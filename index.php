@@ -621,7 +621,7 @@ declare(strict_types=1);
 //   $total+=$value;
 
 //  };
-//    echo  "Total score is : " .$total ."<br>"."<br>";
+//    echo  "Total score is: " .$total ."<br>"."<br>";
 //    echo "Average score is " .$total/count($score) ."<br>"."<br>";
 
 //    foreach($score as $key => $value){
